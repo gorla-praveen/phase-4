@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration System</title>
+<link rel="stylesheet" href="day3style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Registration System</h1>
+
+    <form id="studentForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Name"
+        >
+
+        <small id="nameError" class="error"></small>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter Email"
+        >
+
+        <small id="emailError" class="error"></small>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter Password"
+        >
+
+        <small id="passwordError" class="error"></small>
+
+        <input
+            type="text"
+            id="mobile"
+            placeholder="Enter Mobile Number"
+        >
+
+        <small id="mobileError" class="error"></small>
+
+        <button type="submit">
+            Register Student
+        </button>
+
+    </form>
+
+    <p id="successMessage"></p>
+
+    <h2>Registered Students</h2>
+
+    <div id="studentContainer"></div>
+
+</div>
+
+<script src="day3script.js"></script>
+
+</body>
+</html>

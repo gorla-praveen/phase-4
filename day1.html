@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Management</title>
+    <link rel="stylesheet" href="day1style.css">
+</head>
+<body>
+
+    <h1>🎓 Student Result Management System</h1>
+
+    <div class="form-container">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Student Name"
+        >
+
+        <input
+            type="number"
+            id="math"
+            placeholder="Math Marks"
+        >
+
+        <input
+            type="number"
+            id="science"
+            placeholder="Science Marks"
+        >
+
+        <input
+            type="number"
+            id="english"
+            placeholder="English Marks"
+        >
+
+        <select id="attendance">
+            <option value="true">Present</option>
+            <option value="false">Absent</option>
+        </select>
+
+        <button onclick="addStudent()">
+            Add Student
+        </button>
+
+    </div>
+
+    <div id="studentContainer"></div>
+
+    <script src="day1script.js"></script>
+
+</body>
+</html>
